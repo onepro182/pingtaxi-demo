@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>PingTaxi · pide tu taxi</title>
+<meta name="description" content="App del cliente de PingTaxi: precio del taxímetro antes de pedir, seguimiento y recibo digital." />
+<meta http-equiv="Cache-Control" content="no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta name="theme-color" content="#0F6E5C" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="styles.css?v=b686bb1d" />
+</head>
+<body>
+<div class="tl-shell">
+  <header class="tl-top">
+    <div class="tl-brand">
+      <span class="tl-logo" id="brandLogo">T</span>
+      <span class="tl-brandtext">
+        <strong id="brandName">PingTaxi</strong>
+        <small id="brandTag">App del cliente · demo</small>
+      </span>
+    </div>
+    <div class="tl-topact">
+      <button class="tl-iconbtn" id="btnInfo" type="button" aria-label="Qué es real y qué está simulado">i</button>
+      <button class="tl-iconbtn" id="btnReset" type="button" aria-label="Reiniciar la demo">↺</button>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <footer class="tl-foot">
+    <span id="footNote">Demo con datos simulados · tarifa oficial de Málaga</span>
+  </footer>
+</div>
+
+<div id="sheet" class="tl-sheet" hidden>
+  <div class="tl-sheetbox" id="sheetBox"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>window.TL_BUILD = "b686bb1d"; window.TL_FORCE = "cliente";</script>
+<script src="data.js?v=b686bb1d"></script>
+<script src="app-core.js?v=b686bb1d"></script>
+<script src="app.js?v=b686bb1d"></script>
+<script src="sim.js?v=b686bb1d"></script>
+</body>
+</html>
