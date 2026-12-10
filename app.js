@@ -182,8 +182,6 @@
 
     h.push('<div class="tl-toggle"><div style="flex:1"><strong>' + (d.state === 'offline' ? 'Desconectado' : 'En servicio') + '</strong><div class="tl-mini">' + (d.active ? 'Cuenta activada por la central' : 'Cuenta pendiente de activación') + '</div></div><button class="tl-switch" role="switch" aria-checked="' + (d.state !== 'offline') + '" data-act="online" type="button" aria-label="En servicio"></button></div>');
 
-    h.push('<div class="tl-card" style="padding:10px"><div class="tl-map" id="mapa-drv" style="height:200px"><span class="tl-mapbadge">Tu posición y la flota</span></div></div>');
-
     if (!d.active) {
       h.push('<div class="tl-card"><h2>Falta la verificación</h2><p class="tl-sub">La central revisa licencia municipal, carné profesional, autorización del vehículo, ITV y seguro antes de activar la cuenta. Sin eso no se puede circular en la app.</p><button class="tl-btn ghost sm" data-act="go-central" type="button">Abrir la central</button></div>');
     }
@@ -210,6 +208,7 @@
       h.push('</div>');
     }
 
+    h.push('<div class="tl-card" style="padding:10px"><div class="tl-map" id="mapa-drv" style="height:200px"><span class="tl-mapbadge">Tu posición y la flota</span></div></div>');
     h.push('<div class="tl-card"><div class="tl-row"><h2>Hoy</h2><span class="tl-pill neutral">' + today.length + ' viajes</span></div>');
     h.push('<div class="tl-kpis" style="margin-top:8px">');
     h.push('<div class="tl-kpi"><b>' + TL.money(gross) + '</b><small>Bruto</small></div>');
