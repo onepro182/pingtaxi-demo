@@ -1,4 +1,4 @@
-/* TaxiLink demo — núcleo: estado, tarifa, mapa, simulación, utilidades. */
+/* PingTaxi demo — núcleo: estado, tarifa, mapa, simulación, utilidades. */
 (function () {
   var D = window.TL_DATA;
   var KEY = 'taxilink.demo.v1';

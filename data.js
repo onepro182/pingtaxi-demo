@@ -3,9 +3,9 @@
 
 window.TL_DATA = {
   brand: {
-    name: "TaxiLink",
+    name: "PingTaxi",
     tagline: "Demo · marca configurable",
-    logoLetter: "T"
+    logoLetter: "P"
   },
 
   city: { name: "Málaga", lat: 36.7213, lng: -4.4213, zoom: 14 },

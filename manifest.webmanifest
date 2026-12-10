@@ -1,6 +1,6 @@
 {
-  "name": "TaxiLink demo",
-  "short_name": "TaxiLink",
+  "name": "PingTaxi demo",
+  "short_name": "PingTaxi",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F7F9FA",

@@ -1,4 +1,4 @@
-/* TaxiLink demo — vistas e interacción. */
+/* PingTaxi demo — vistas e interacción. */
 (function () {
   var TL = window.TL, D = TL.D;
   var markerStores = {};
@@ -135,7 +135,7 @@
   function receiptLines(r) {
     var d = TL.driverById(r.driverId), f = r.fare;
     var L = [];
-    L.push('TAXILINK · RECIBO DE VIAJE');
+    L.push('PINGTAXI · RECIBO DE VIAJE');
     L.push('Viaje ' + r.id);
     L.push('Fecha ' + new Date(r.finishedAt || Date.now()).toLocaleString('es-ES'));
     L.push('');
