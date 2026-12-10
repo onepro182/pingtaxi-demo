@@ -547,6 +547,20 @@
     TL.save();
   }
 
+  /* ---------------- control de version en el navegador ---------------- */
+  function versionCheck() {
+    if (!window.TL_BUILD || !/^https?:$/.test(location.protocol)) return;
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (v) {
+      if (v && v.build && v.build !== window.TL_BUILD) {
+        var bar = document.createElement('div');
+        bar.className = 'tl-newver';
+        bar.innerHTML = '<span>Hay una version nueva (' + (v.version || '') + ' - ' + (v.build || '') + ')</span><button type="button">Recargar</button>';
+        bar.querySelector('button').onclick = function () { location.reload(true); };
+        document.body.appendChild(bar);
+      }
+    }).catch(function () {});
+  }
+
   /* ---------------- arranque ---------------- */
   function boot() {
     var q = new URLSearchParams(location.search);
@@ -558,6 +572,7 @@
     if (tab) S().ui.adminTab = tab;
     render();
     TL.startTick(tickRender);
+    versionCheck();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

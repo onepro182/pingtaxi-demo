@@ -4,11 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>PingTaxi · app de taxi con marca propia</title>
+<meta http-equiv="Cache-Control" content="no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
 <meta name="theme-color" content="#0F6E5C" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="icon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="styles.css?v=bd6ee126" />
 </head>
 <body>
 <div class="tl-shell">
@@ -44,8 +46,9 @@
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="data.js"></script>
-<script src="app-core.js"></script>
-<script src="app.js"></script>
+<script>window.TL_BUILD = "bd6ee126";</script>
+<script src="data.js?v=bd6ee126"></script>
+<script src="app-core.js?v=bd6ee126"></script>
+<script src="app.js?v=bd6ee126"></script>
 </body>
 </html>

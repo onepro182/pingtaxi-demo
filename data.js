@@ -4,7 +4,7 @@
 window.TL_DATA = {
   brand: {
     name: "PingTaxi",
-    tagline: "Demo · marca configurable",
+    tagline: "Demo v1.0.0 · 10/12/2026",
     logoLetter: "P"
   },
 
