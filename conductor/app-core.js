@@ -1,7 +1,7 @@
 /* PingTaxi demo — núcleo: estado, tarifa, mapa, simulación, utilidades. */
 (function () {
   var D = window.TL_DATA;
-  var KEY = 'taxilink.demo.v1';
+  var KEY = 'pingtaxi.demo.conductor.v1';
 
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
