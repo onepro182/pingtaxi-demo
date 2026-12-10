@@ -3,52 +3,54 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>PingTaxi · app de taxi con marca propia</title>
+<title>PingTaxi · la demo tiene dos enlaces</title>
 <meta http-equiv="Cache-Control" content="no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta name="theme-color" content="#0F6E5C" />
-<link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="icon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="styles.css?v=bd6ee126" />
+<style>
+  :root{--verde:#0F6E5C;--verde2:#124A41;--amarillo:#F5B301;--gris:#5B6870}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F4F6F7;color:#111;-webkit-font-smoothing:antialiased}
+  header{background:var(--verde);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:12px}
+  .logo{width:40px;height:40px;border-radius:12px;background:var(--amarillo);color:#111;display:grid;place-items:center;font-weight:800;font-size:20px}
+  header strong{display:block;font-size:17px}
+  header small{opacity:.85;font-size:12px}
+  main{max-width:560px;margin:0 auto;padding:22px 18px 40px}
+  h1{font-size:22px;line-height:1.25;margin:8px 0 10px;letter-spacing:-.2px}
+  p.lead{color:var(--gris);font-size:14.5px;line-height:1.5;margin:0 0 20px}
+  a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #E3E8EC;border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+  a.card:active{background:#F7FAF9}
+  a.card b{display:block;font-size:16px;margin-bottom:4px}
+  a.card span{display:block;color:var(--gris);font-size:13px;line-height:1.45}
+  a.card .go{float:right;color:var(--verde);font-weight:700;font-size:18px;margin-left:10px}
+  .note{background:#fff;border:1px solid #E3E8EC;border-radius:14px;padding:14px;font-size:13px;color:var(--gris);line-height:1.5;margin-top:18px}
+  footer{max-width:560px;margin:0 auto;padding:0 18px 30px;color:#8A959D;font-size:12px}
+</style>
 </head>
 <body>
-<div class="tl-shell">
-  <header class="tl-top">
-    <div class="tl-brand">
-      <span class="tl-logo" id="brandLogo">T</span>
-      <span class="tl-brandtext">
-        <strong id="brandName">PingTaxi</strong>
-        <small id="brandTag">Demo · marca configurable</small>
-      </span>
-    </div>
-    <div class="tl-topact">
-      <button class="tl-iconbtn" id="btnInfo" type="button" aria-label="Qué es real y qué está simulado">i</button>
-      <button class="tl-iconbtn" id="btnReset" type="button" aria-label="Reiniciar la demo">↺</button>
-    </div>
-  </header>
+<header>
+  <span class="logo">P</span>
+  <span><strong>PingTaxi</strong><small>Demo · datos simulados</small></span>
+</header>
+<main>
+  <h1>La demo tiene dos enlaces, uno por parte</h1>
+  <p class="lead">Cada app va sola en su enlace, para poder enviar una a una empresa de taxis y otra a un conductor. La central de despacho no está aquí: es la aplicación de escritorio PingTaxi Central, la que ya está instalada en el ordenador.</p>
 
-  <nav class="tl-roles" id="roles">
-    <button data-role="cliente" type="button">Cliente</button>
-    <button data-role="conductor" type="button">Conductor</button>
-    <button data-role="central" type="button">Central</button>
-  </nav>
+  <a class="card" href="cliente/">
+    <span class="go">›</span>
+    <b>App del cliente</b>
+    <span>Para el pasajero: precio del taxímetro antes de pedir, taxi en el mapa, seguimiento del viaje y recibo digital.</span>
+  </a>
 
-  <main id="view"></main>
+  <a class="card" href="conductor/">
+    <span class="go">›</span>
+    <b>App del conductor</b>
+    <span>Para el taxista: ponerse en servicio, aceptar o rechazar viajes, neto del día y botón de pánico.</span>
+  </a>
 
-  <footer class="tl-foot">
-    <span id="footNote">Demo con datos simulados · tarifa oficial de Málaga</span>
-  </footer>
-</div>
-
-<div id="sheet" class="tl-sheet" hidden>
-  <div class="tl-sheetbox" id="sheetBox"></div>
-</div>
-
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>window.TL_BUILD = "bd6ee126";</script>
-<script src="data.js?v=bd6ee126"></script>
-<script src="app-core.js?v=bd6ee126"></script>
-<script src="app.js?v=bd6ee126"></script>
+  <div class="note">La versión anterior juntaba las tres partes en una sola página con pestañas. Se ha separado: aquí ya no hay pestañas de cliente, conductor ni central.</div>
+</main>
+<footer>Demo con datos simulados · tarifa oficial de Málaga (BOJA 09/02/2026) · mapa de OpenStreetMap</footer>
 </body>
 </html>
